@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Captures et journaux : peuvent contenir des données privées ou des clés
+*.pcap
+*.pcapng
+*.log
+log.txt
+
+# Réglages locaux
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,6 @@
+device nRF52832_xxAA
+si SWD
+speed 4000
+connect
+loadfile sniffer_nrf52832_4.1.1_sans_dcdc.hex
+exit
