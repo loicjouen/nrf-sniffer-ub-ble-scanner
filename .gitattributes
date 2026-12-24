@@ -1,0 +1,2 @@
+# Conserve chaque fichier octet pour octet (empreintes du firmware, .bat en CRLF, .sh en LF)
+* -text
