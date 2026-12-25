@@ -102,7 +102,11 @@ docs/
 | Documentation, scripts J-Link et corrections apportées au plugin et au firmware | [MIT](LICENSE) |
 | Firmware, plugin et profil Wireshark 4.1.1 de Nordic, y compris dans les versions modifiées | [Licence de l'archive Nordic](LICENSE-Nordic.txt), et celle en tête des fichiers Python qui en portent une |
 
-- **Archive 4.1.1 :** sa licence dit s'appliquer à tous ses fichiers, donc aussi au firmware. Elle permet la modification et la redistribution si elle est conservée. C'est sur elle que repose la diffusion du firmware modifié.
-- **Fichiers Python :** l'en-tête de la plupart d'entre eux porte une autre licence Nordic, à conserver aussi. Elle réserve notamment leur usage aux puces Nordic et interdit de modifier les binaires fournis sous cette licence.
+Le plugin et le firmware peuvent tous deux être modifiés et redistribués, à ces conditions :
+
+- **Fichiers Python :** garder l'en-tête Nordic de ceux qui en portent un. Il autorise la modification, mais réserve l'usage aux puces Nordic.
+- **Firmware `.hex` :** garder `LICENSE-Nordic.txt`. Cette licence dit s'appliquer à tous les fichiers de l'archive 4.1.1, donc aussi au firmware.
+
+L'en-tête des fichiers Python interdit par ailleurs de modifier les logiciels fournis sous forme binaire *sous cette même licence*. Cela ne vise pas les fichiers Python, qui sont du code source. Ce dépôt considère que cela ne vise pas non plus le firmware, couvert par la licence de l'archive ; Nordic ne l'a pas confirmé.
 
 Les modifications sont décrites dans [docs/firmware.md](docs/firmware.md) et [docs/plugin.md](docs/plugin.md). Ce projet n'est ni affilié à Nordic ni approuvé par Nordic.
