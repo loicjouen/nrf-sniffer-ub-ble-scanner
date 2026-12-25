@@ -61,6 +61,8 @@ c7eec6b52fe764eb5fdf35464a3cc69dded68a1e101ba32b9c7db3de4741b744  sniffer_nrf528
 8d37a261d218fcb37b6e478ad5fee173177bcaa0cc9a7d6ff711bfefe15e5a7f  sniffer_nrf52832_4.1.1_original.hex
 ```
 
+Le firmware d'origine est identique au fichier `hex/sniffer_nrf52dk_nrf52832_4.1.1.hex` de l'archive officielle `nrf_sniffer_for_bluetooth_le_4.1.1.zip`.
+
 ## Versions plus récentes
 
 La version 5.0.0, fournie avec `nrfutil ble-sniffer` 0.22.0, n'est pas recommandée ici :
